@@ -15,7 +15,7 @@ export function rangeSum(a, b) {
 export function iterationCount(num) {
     let count = 0;
 
-    while (num / 2 > 0.1) {
+    while (num >= 0.1) {
         num = num / 2;
         count++;
     }
